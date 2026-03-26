@@ -1,0 +1,57 @@
+REFUND AND CANCELLATION POLICY
+Last Updated: January 1, 2024
+
+1. OVERVIEW
+At NovaSupport Inc., we are committed to ensuring customer satisfaction. This Refund and Cancellation Policy outlines the terms under which refunds are issued and how customers may cancel their subscriptions.
+
+2. SUBSCRIPTION REFUNDS
+
+2.1 30-Day Money-Back Guarantee
+All new subscriptions (Basic, Pro, and Enterprise) are eligible for a full refund within 30 days of the initial purchase date. No questions asked. To request a refund within this window, contact our support team or use the billing portal.
+
+2.2 Monthly Subscriptions
+For monthly billing plans, refunds are only issued for the current billing period if requested within 7 days of the billing date. Charges for previous billing periods are non-refundable. If you cancel a monthly subscription, you retain access until the end of the paid period.
+
+2.3 Annual Subscriptions
+For annual plans, a prorated refund may be issued for the unused portion of the subscription if cancellation is requested within 90 days of the annual billing date. After 90 days, annual subscriptions are non-refundable but you retain access until the end of the annual term.
+
+2.4 Enterprise Plans
+Enterprise refund terms are governed by the individual contract agreement. Generally, enterprise customers may request refunds for unused portions as defined in their service-level agreement (SLA). Please contact your dedicated account manager for enterprise refund requests.
+
+3. NON-REFUNDABLE ITEMS
+The following are not eligible for refunds:
+- One-time setup fees or onboarding fees
+- Add-on purchases (additional API calls, extra storage, etc.) after they have been consumed
+- Fees incurred due to usage overages
+- Discounted or promotional pricing that has already been applied
+
+4. ACCIDENTAL UPGRADES
+If you accidentally upgrade your plan, you may request a reversal within 24 hours of the upgrade. After 24 hours, the standard refund policy applies. Contact support immediately with your account email and transaction ID.
+
+5. DUPLICATE CHARGES
+If you have been charged more than once for the same subscription period, we will fully refund the duplicate charge within 3-5 business days once verified by our billing team. Please provide your invoice numbers when contacting support.
+
+6. CANCELLATION PROCESS
+To cancel your subscription:
+- Log in to your account and navigate to Settings > Billing > Cancel Subscription
+- Alternatively, contact our support team via chat or email
+- Cancellations take effect at the end of the current billing period
+- You will receive a cancellation confirmation email
+
+7. REFUND PROCESSING TIMELINE
+- Credit/Debit Card refunds: 5-10 business days
+- PayPal refunds: 3-5 business days
+- Bank Transfer refunds: 7-14 business days
+- Cryptocurrency payments: Non-refundable (platform credits issued instead)
+
+8. HOW TO REQUEST A REFUND
+Email: billing@novasupport.com
+Live Chat: Available 24/7 via the in-app chat
+Phone: 1-800-NOVA-SUP (Mon-Fri, 9AM-6PM EST)
+Include: Your account email, invoice number, and reason for refund.
+
+9. CHARGEBACKS
+We encourage customers to contact us before initiating a chargeback with their bank. Chargebacks can result in immediate account suspension. We resolve billing disputes quickly and fairly when contacted directly.
+
+10. AMENDMENTS
+NovaSupportInc. reserves the right to modify this policy at any time. Changes will be communicated via email and posted on the website 30 days prior to taking effect.

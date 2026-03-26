@@ -1,0 +1,107 @@
+CUSTOMER SUPPORT POLICY
+Last Updated: January 1, 2024
+
+1. OVERVIEW
+NovaSupportInc. is dedicated to providing timely, effective, and empathetic customer support. This policy describes our support channels, response times, escalation procedures, and commitments to our customers.
+
+2. SUPPORT CHANNELS
+
+2.1 Live Chat
+Available 24/7 via the in-app chat widget. Best for quick questions, account issues, and general inquiries. Average first response time: under 2 minutes.
+
+2.2 Email Support
+Submit tickets via support@novasupport.com or through the Help Center portal. Responses are provided within SLA windows based on plan (see Section 4).
+
+2.3 Phone Support
+Available to Pro and Enterprise customers only.
+Hours: Monday - Friday, 8AM - 8PM EST
+Phone: 1-800-NOVA-SUP
+Enterprise customers may request 24/7 emergency phone support for critical issues.
+
+2.4 Help Center & Documentation
+Self-service knowledge base available at help.novasupport.com with articles, video tutorials, API documentation, and FAQs. Available to all users at all times.
+
+2.5 Community Forum
+User community forum for peer-to-peer support, feature requests, and best practices. Monitored by our team during business hours.
+
+3. TICKET PRIORITY LEVELS
+
+Priority: CRITICAL
+Definition: Service completely unavailable, data loss, or security breach affecting business operations.
+Examples: Platform-wide outage, data corruption, security incident.
+SLA Response: 15 minutes
+
+Priority: HIGH
+Definition: Major feature broken, significant performance degradation, or billing emergency.
+Examples: SSO failure, payment processing error, data export failure.
+SLA Response: 2 hours
+
+Priority: MEDIUM
+Definition: Feature partially working, workaround available, or non-urgent billing question.
+Examples: Dashboard loading slowly, invoice discrepancy, integration issue.
+SLA Response: 8 business hours
+
+Priority: LOW
+Definition: General questions, feature requests, how-to queries, or cosmetic issues.
+Examples: Documentation questions, UI feedback, account preference updates.
+SLA Response: 24 business hours
+
+4. RESPONSE TIME SLA BY PLAN
+
+Basic Plan:
+- Critical: 4 hours
+- High: 12 hours
+- Medium: 24 hours
+- Low: 48 hours
+- Support channels: Chat, Email
+
+Pro Plan:
+- Critical: 1 hour
+- High: 4 hours
+- Medium: 8 hours
+- Low: 24 hours
+- Support channels: Chat, Email, Phone
+
+Enterprise Plan:
+- Critical: 15 minutes
+- High: 2 hours
+- Medium: 4 hours
+- Low: 12 hours
+- Support channels: Chat, Email, Phone, Dedicated Account Manager, Slack Connect
+
+5. ESCALATION PROCESS
+5.1 Tier 1 Support: Front-line agents handle general inquiries, password resets, billing questions, and documented troubleshooting steps.
+5.2 Tier 2 Support: Technical specialists handle complex integration issues, API problems, and bugs. Escalated automatically if not resolved by Tier 1 within SLA.
+5.3 Tier 3 Support: Engineering team involvement for critical bugs, data issues, or platform-level problems. Reserved for issues that cannot be resolved at Tier 2.
+5.4 Management Escalation: If you are unsatisfied with the resolution or response time, you may request escalation to a Support Manager by asking any agent.
+
+6. OUT-OF-SCOPE SUPPORT
+Our support team cannot assist with:
+- Third-party integrations not officially listed in our documentation
+- Custom development or code written by the customer
+- Issues caused by customer-side infrastructure or network problems
+- Data recovery for data deleted by the customer intentionally
+
+7. TICKET LIFECYCLE
+- Submitted: Ticket received, automated confirmation sent
+- In Progress: Agent assigned and actively working
+- Pending Customer: Waiting for customer information or response
+- Resolved: Solution provided, ticket closed after 72 hours of no response
+- Closed: Permanently closed. Customers may reopen within 7 days
+
+8. CUSTOMER SATISFACTION
+After every resolved ticket, we send a CSAT survey (1-5 stars). We review all low-rated tickets. Our target CSAT score is 4.5/5. Feedback is used for agent training and process improvement.
+
+9. MAINTENANCE WINDOWS
+Scheduled maintenance is performed on the second Sunday of each month from 2AM-4AM UTC. Customers are notified 72 hours in advance via email and status page (status.novasupport.com).
+
+10. SERVICE LEVEL AGREEMENT (SLA) CREDITS
+If we fail to meet response time SLAs for Enterprise customers, the following service credits apply:
+- Missing Critical SLA: 10% credit on monthly invoice
+- Missing High SLA (2+ incidents/month): 5% credit on monthly invoice
+Credits are applied automatically to the next billing cycle. Maximum credit is 30% of monthly invoice value.
+
+11. CONTACT US
+Support Portal: help.novasupport.com
+Email: support@novasupport.com
+Emergency Line (Enterprise): 1-800-NOVA-ENT

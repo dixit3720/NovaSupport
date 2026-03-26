@@ -1,0 +1,16 @@
+anthropic
+langchain
+langchain-anthropic
+langchain-openai
+langchain-google-genai
+langchain-community
+langchain-chroma
+langchain-huggingface
+langgraph
+mcp
+chromadb
+sentence-transformers
+streamlit
+sqlalchemy
+python-dotenv
+pypdf

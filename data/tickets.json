@@ -1,0 +1,242 @@
+[
+  {
+    "id": 1, "customer_id": 1,
+    "subject": "Cannot access Pro dashboard features",
+    "description": "After upgrading to Pro plan, I still see the Basic dashboard. Features like advanced analytics and custom reports are not visible.",
+    "status": "closed", "priority": "high", "category": "technical",
+    "created_at": "2024-01-10", "resolved_at": "2024-01-11",
+    "resolution": "Cache cleared and account permissions refreshed. Pro features now accessible."
+  },
+  {
+    "id": 2, "customer_id": 1,
+    "subject": "Request refund for duplicate charge",
+    "description": "I was charged twice for my January subscription. Order #INV-2024-0089 and #INV-2024-0091 both show $49.99.",
+    "status": "closed", "priority": "high", "category": "billing",
+    "created_at": "2024-01-18", "resolved_at": "2024-01-19",
+    "resolution": "Duplicate charge confirmed. Refund of $49.99 issued to original payment method within 5-7 business days."
+  },
+  {
+    "id": 3, "customer_id": 1,
+    "subject": "API rate limit too low for our use case",
+    "description": "Our integration hits the 1000 req/hr limit by noon. Requesting a temporary increase or guidance on upgrading.",
+    "status": "open", "priority": "medium", "category": "technical",
+    "created_at": "2024-03-05", "resolved_at": null,
+    "resolution": null
+  },
+  {
+    "id": 4, "customer_id": 2,
+    "subject": "SSO configuration not working",
+    "description": "Enterprise SSO setup with Okta is failing at the SAML assertion step. Getting error: 'Invalid audience URI'.",
+    "status": "closed", "priority": "critical", "category": "technical",
+    "created_at": "2023-11-02", "resolved_at": "2023-11-02",
+    "resolution": "Corrected audience URI in SAML settings. SSO now functional. Provided documentation for future reference."
+  },
+  {
+    "id": 5, "customer_id": 2,
+    "subject": "Need invoice with GST breakdown",
+    "description": "Our finance team requires invoices with itemized GST breakdown for tax compliance. Current invoices don't include this.",
+    "status": "closed", "priority": "medium", "category": "billing",
+    "created_at": "2024-02-14", "resolved_at": "2024-02-15",
+    "resolution": "Updated billing profile with GST number. Retroactive invoices regenerated and sent to billing email."
+  },
+  {
+    "id": 6, "customer_id": 2,
+    "subject": "Data export failing for large datasets",
+    "description": "Exports over 500k rows time out after 30 seconds. Need bulk export capability for our analytics pipeline.",
+    "status": "in_progress", "priority": "high", "category": "technical",
+    "created_at": "2024-03-10", "resolved_at": null,
+    "resolution": null
+  },
+  {
+    "id": 7, "customer_id": 3,
+    "subject": "Forgot password email not arriving",
+    "description": "Tried resetting password 3 times. Reset email not arriving. Checked spam folder.",
+    "status": "closed", "priority": "medium", "category": "technical",
+    "created_at": "2024-01-22", "resolved_at": "2024-01-22",
+    "resolution": "Email domain had strict DMARC policy blocking our emails. Whitelisted our sending domain. Password reset sent successfully."
+  },
+  {
+    "id": 8, "customer_id": 3,
+    "subject": "Want to upgrade to Pro plan",
+    "description": "Interested in upgrading. Can I get a discount for annual billing?",
+    "status": "closed", "priority": "low", "category": "general",
+    "created_at": "2024-02-28", "resolved_at": "2024-02-28",
+    "resolution": "Provided information on Pro annual plan with 20% discount. Customer decided to stay on Basic for now."
+  },
+  {
+    "id": 9, "customer_id": 4,
+    "subject": "Account not accessible after suspension notice",
+    "description": "Received a suspension warning email but I have not violated any terms. Account now shows as inactive.",
+    "status": "closed", "priority": "high", "category": "general",
+    "created_at": "2023-12-01", "resolved_at": "2023-12-03",
+    "resolution": "Investigation found automated fraud flag was triggered incorrectly. Account restored and flag removed."
+  },
+  {
+    "id": 10, "customer_id": 4,
+    "subject": "Requesting full account data export before cancellation",
+    "description": "Planning to cancel subscription. Need all my data exported per GDPR rights.",
+    "status": "closed", "priority": "medium", "category": "general",
+    "created_at": "2024-01-30", "resolved_at": "2024-02-01",
+    "resolution": "Full data export prepared and securely sent to registered email. Account cancellation processed."
+  },
+  {
+    "id": 11, "customer_id": 5,
+    "subject": "Custom domain setup for white-label",
+    "description": "Need help mapping our custom domain app.acmecorp.com to the platform for white-label deployment.",
+    "status": "closed", "priority": "high", "category": "technical",
+    "created_at": "2023-09-15", "resolved_at": "2023-09-16",
+    "resolution": "DNS CNAME records configured. SSL certificate provisioned. White-label domain live."
+  },
+  {
+    "id": 12, "customer_id": 5,
+    "subject": "Monthly invoice amount incorrect",
+    "description": "Enterprise plan shows $1200/mo but we are being billed $1350. Discrepancy of $150 unexplained.",
+    "status": "closed", "priority": "high", "category": "billing",
+    "created_at": "2024-01-05", "resolved_at": "2024-01-06",
+    "resolution": "Overage charges for exceeding 50-user seat limit identified and explained. Customer added 5 more seats at correct rate."
+  },
+  {
+    "id": 13, "customer_id": 5,
+    "subject": "Bulk user provisioning via SCIM",
+    "description": "Need to onboard 200 users via SCIM provisioning from Azure AD. Existing SCIM endpoint not syncing correctly.",
+    "status": "in_progress", "priority": "critical", "category": "technical",
+    "created_at": "2024-03-12", "resolved_at": null,
+    "resolution": null
+  },
+  {
+    "id": 14, "customer_id": 6,
+    "subject": "Payment failed, account suspended",
+    "description": "Card declined for renewal. I have updated the card but account is still suspended.",
+    "status": "closed", "priority": "high", "category": "billing",
+    "created_at": "2024-02-10", "resolved_at": "2024-02-10",
+    "resolution": "New card charged successfully. Account reactivated. Advised customer to ensure billing details are always current."
+  },
+  {
+    "id": 15, "customer_id": 6,
+    "subject": "Refund request after accidental upgrade",
+    "description": "Accidentally clicked upgrade to Pro. I don't need Pro features. Please refund and downgrade.",
+    "status": "closed", "priority": "medium", "category": "billing",
+    "created_at": "2024-03-01", "resolved_at": "2024-03-01",
+    "resolution": "Pro upgrade refunded within 24-hour window. Account downgraded to Basic."
+  },
+  {
+    "id": 16, "customer_id": 7,
+    "subject": "Webhook events not being delivered",
+    "description": "Webhook endpoint configured but not receiving any events for order.created and payment.completed.",
+    "status": "closed", "priority": "high", "category": "technical",
+    "created_at": "2024-01-14", "resolved_at": "2024-01-15",
+    "resolution": "Firewall on customer's server was blocking our IP range. Provided list of IPs to whitelist."
+  },
+  {
+    "id": 17, "customer_id": 7,
+    "subject": "Need dedicated account manager",
+    "description": "As a growing Pro customer, I'd like to know if we qualify for a dedicated account manager.",
+    "status": "closed", "priority": "low", "category": "general",
+    "created_at": "2024-02-20", "resolved_at": "2024-02-21",
+    "resolution": "Dedicated account manager assigned. Introduction email sent."
+  },
+  {
+    "id": 18, "customer_id": 7,
+    "subject": "Mobile app crashing on iOS 17.3",
+    "description": "App crashes immediately on launch after updating to iOS 17.3. Other users on team reporting same issue.",
+    "status": "open", "priority": "critical", "category": "technical",
+    "created_at": "2024-03-14", "resolved_at": null,
+    "resolution": null
+  },
+  {
+    "id": 19, "customer_id": 8,
+    "subject": "How to integrate with Zapier",
+    "description": "Looking for documentation on setting up Zapier integration with the platform.",
+    "status": "closed", "priority": "low", "category": "general",
+    "created_at": "2024-02-05", "resolved_at": "2024-02-05",
+    "resolution": "Sent Zapier integration guide and video tutorial. Customer set up integration successfully."
+  },
+  {
+    "id": 20, "customer_id": 8,
+    "subject": "Wrong plan charged during free trial",
+    "description": "Free trial ended and was charged for Pro plan instead of Basic I selected.",
+    "status": "closed", "priority": "high", "category": "billing",
+    "created_at": "2024-03-02", "resolved_at": "2024-03-03",
+    "resolution": "Pro charge reversed. Correct Basic plan charge applied. Difference refunded."
+  },
+  {
+    "id": 21, "customer_id": 9,
+    "subject": "Compliance report for SOC2 audit",
+    "description": "Our auditors need a SOC2 Type II compliance report and penetration test results for vendor assessment.",
+    "status": "closed", "priority": "high", "category": "general",
+    "created_at": "2024-01-08", "resolved_at": "2024-01-10",
+    "resolution": "SOC2 Type II report and pen test summary shared under NDA with customer's security team."
+  },
+  {
+    "id": 22, "customer_id": 9,
+    "subject": "Data residency requirement for EU",
+    "description": "Our EU subsidiary requires data to be stored in EU region. Current setup routes all data through US.",
+    "status": "in_progress", "priority": "critical", "category": "technical",
+    "created_at": "2024-03-08", "resolved_at": null,
+    "resolution": null
+  },
+  {
+    "id": 23, "customer_id": 9,
+    "subject": "Annual contract renewal negotiation",
+    "description": "Current enterprise contract expires April 2024. Want to discuss renewal pricing and new feature requirements.",
+    "status": "open", "priority": "medium", "category": "general",
+    "created_at": "2024-03-15", "resolved_at": null,
+    "resolution": null
+  },
+  {
+    "id": 24, "customer_id": 10,
+    "subject": "Two-factor authentication not working",
+    "description": "2FA codes from Google Authenticator are being rejected. Clock sync seems correct.",
+    "status": "closed", "priority": "medium", "category": "technical",
+    "created_at": "2024-02-18", "resolved_at": "2024-02-18",
+    "resolution": "Session invalidation issue identified. User logged out of all sessions, re-enrolled 2FA. Issue resolved."
+  },
+  {
+    "id": 25, "customer_id": 10,
+    "subject": "Upgrade from Pro to Enterprise",
+    "description": "Team has grown to 25 members. Looking to upgrade to Enterprise for SSO and advanced permissions.",
+    "status": "closed", "priority": "medium", "category": "general",
+    "created_at": "2024-03-11", "resolved_at": "2024-03-12",
+    "resolution": "Upgraded to Enterprise plan. SSO setup guide shared. Prorated billing adjustment applied."
+  },
+  {
+    "id": 26, "customer_id": 11,
+    "subject": "Cannot cancel subscription online",
+    "description": "Cancel button on billing page shows error: 'Action unavailable'. Need to cancel before next billing cycle.",
+    "status": "closed", "priority": "high", "category": "billing",
+    "created_at": "2023-12-20", "resolved_at": "2023-12-20",
+    "resolution": "Bug in cancellation UI identified. Cancellation processed manually. Engineering team notified of bug."
+  },
+  {
+    "id": 27, "customer_id": 11,
+    "subject": "Data export before account closure",
+    "description": "Need to export all project data and activity logs before the account is fully closed.",
+    "status": "closed", "priority": "medium", "category": "general",
+    "created_at": "2024-01-03", "resolved_at": "2024-01-04",
+    "resolution": "Complete data archive generated and sent via secure download link. Account closed as requested."
+  },
+  {
+    "id": 28, "customer_id": 12,
+    "subject": "Report generation taking too long",
+    "description": "Monthly summary reports are taking 15+ minutes to generate. Used to be under 2 minutes.",
+    "status": "closed", "priority": "medium", "category": "technical",
+    "created_at": "2024-02-22", "resolved_at": "2024-02-24",
+    "resolution": "Database query optimization issue identified in reporting module. Hotfix deployed. Reports now generate in under 90 seconds."
+  },
+  {
+    "id": 29, "customer_id": 12,
+    "subject": "Need team collaboration features",
+    "description": "Looking for features like shared workspaces, commenting, and real-time collaboration. Are these on the roadmap?",
+    "status": "closed", "priority": "low", "category": "general",
+    "created_at": "2024-03-06", "resolved_at": "2024-03-06",
+    "resolution": "Shared workspace is in beta. Invited customer to beta program. Real-time collaboration scheduled for Q3 2024."
+  },
+  {
+    "id": 30, "customer_id": 12,
+    "subject": "Billing address update needed",
+    "description": "Company moved offices. Need to update billing address for invoices and tax compliance.",
+    "status": "open", "priority": "low", "category": "billing",
+    "created_at": "2024-03-16", "resolved_at": null,
+    "resolution": null
+  }
+]

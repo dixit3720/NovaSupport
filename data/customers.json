@@ -1,0 +1,134 @@
+[
+  {
+    "id": 1,
+    "name": "Ema Watson",
+    "email": "ema.watson@email.com",
+    "phone": "+1-555-0101",
+    "plan": "Pro",
+    "status": "active",
+    "location": "New York, USA",
+    "join_date": "2022-03-15",
+    "total_spent": 1240.00
+  },
+  {
+    "id": 2,
+    "name": "Liam Chen",
+    "email": "liam.chen@email.com",
+    "phone": "+1-555-0102",
+    "plan": "Enterprise",
+    "status": "active",
+    "location": "San Francisco, USA",
+    "join_date": "2021-07-22",
+    "total_spent": 5800.00
+  },
+  {
+    "id": 3,
+    "name": "Sofia Patel",
+    "email": "sofia.patel@email.com",
+    "phone": "+1-555-0103",
+    "plan": "Basic",
+    "status": "active",
+    "location": "Austin, USA",
+    "join_date": "2023-01-10",
+    "total_spent": 320.00
+  },
+  {
+    "id": 4,
+    "name": "Marcus Johnson",
+    "email": "marcus.j@email.com",
+    "phone": "+1-555-0104",
+    "plan": "Pro",
+    "status": "inactive",
+    "location": "Chicago, USA",
+    "join_date": "2021-11-05",
+    "total_spent": 980.00
+  },
+  {
+    "id": 5,
+    "name": "Aiko Tanaka",
+    "email": "aiko.tanaka@email.com",
+    "phone": "+1-555-0105",
+    "plan": "Enterprise",
+    "status": "active",
+    "location": "Seattle, USA",
+    "join_date": "2020-06-18",
+    "total_spent": 12400.00
+  },
+  {
+    "id": 6,
+    "name": "Carlos Rivera",
+    "email": "c.rivera@email.com",
+    "phone": "+1-555-0106",
+    "plan": "Basic",
+    "status": "suspended",
+    "location": "Miami, USA",
+    "join_date": "2023-05-30",
+    "total_spent": 160.00
+  },
+  {
+    "id": 7,
+    "name": "Priya Sharma",
+    "email": "priya.s@email.com",
+    "phone": "+1-555-0107",
+    "plan": "Pro",
+    "status": "active",
+    "location": "Boston, USA",
+    "join_date": "2022-09-12",
+    "total_spent": 1560.00
+  },
+  {
+    "id": 8,
+    "name": "Noah Williams",
+    "email": "noah.w@email.com",
+    "phone": "+1-555-0108",
+    "plan": "Basic",
+    "status": "active",
+    "location": "Denver, USA",
+    "join_date": "2023-08-01",
+    "total_spent": 240.00
+  },
+  {
+    "id": 9,
+    "name": "Fatima Al-Hassan",
+    "email": "fatima.h@email.com",
+    "phone": "+1-555-0109",
+    "plan": "Enterprise",
+    "status": "active",
+    "location": "Houston, USA",
+    "join_date": "2021-02-28",
+    "total_spent": 9600.00
+  },
+  {
+    "id": 10,
+    "name": "James O'Brien",
+    "email": "james.ob@email.com",
+    "phone": "+1-555-0110",
+    "plan": "Pro",
+    "status": "active",
+    "location": "Portland, USA",
+    "join_date": "2022-12-20",
+    "total_spent": 1100.00
+  },
+  {
+    "id": 11,
+    "name": "Yuki Nakamura",
+    "email": "yuki.n@email.com",
+    "phone": "+1-555-0111",
+    "plan": "Basic",
+    "status": "inactive",
+    "location": "Los Angeles, USA",
+    "join_date": "2022-04-14",
+    "total_spent": 480.00
+  },
+  {
+    "id": 12,
+    "name": "Elena Petrov",
+    "email": "elena.p@email.com",
+    "phone": "+1-555-0112",
+    "plan": "Pro",
+    "status": "active",
+    "location": "Atlanta, USA",
+    "join_date": "2023-03-07",
+    "total_spent": 780.00
+  }
+]

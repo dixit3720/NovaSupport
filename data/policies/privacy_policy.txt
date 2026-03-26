@@ -1,0 +1,82 @@
+PRIVACY POLICY
+Last Updated: January 1, 2024
+
+1. INTRODUCTION
+NovaSupportInc. ("we", "our", "us") is committed to protecting your personal information. This Privacy Policy explains how we collect, use, share, and protect data when you use our platform and services.
+
+2. INFORMATION WE COLLECT
+
+2.1 Account Information
+When you register, we collect: full name, email address, phone number, company name, billing address, and payment information (stored securely via our PCI-DSS compliant payment processor).
+
+2.2 Usage Data
+We automatically collect: IP addresses, browser type, operating system, pages visited, features used, session duration, and API usage logs. This data helps us improve our product and troubleshoot issues.
+
+2.3 Support Data
+When you contact our support team, we collect and retain: conversation transcripts, uploaded files, diagnostic information, and any personal data you choose to share to resolve your issue.
+
+2.4 Cookies and Tracking
+We use first-party cookies for authentication and session management. We use analytics cookies (e.g., Google Analytics) to understand usage patterns. You can opt out of analytics cookies via your account settings or browser settings.
+
+3. HOW WE USE YOUR INFORMATION
+- To provide, operate, and improve our services
+- To process payments and send billing communications
+- To respond to support requests and troubleshoot issues
+- To send product updates, security alerts, and service announcements
+- To detect and prevent fraud, abuse, and security incidents
+- To comply with legal obligations
+
+4. DATA SHARING AND DISCLOSURE
+
+4.1 Third-Party Service Providers
+We share data with trusted third parties who assist us in operating our services:
+- Payment processors (Stripe, PayPal)
+- Cloud infrastructure (AWS, Google Cloud)
+- Analytics providers (Google Analytics, Mixpanel)
+- Customer communication tools (Intercom, Mailgun)
+All providers are contractually bound to protect your data and may not use it for their own purposes.
+
+4.2 Legal Requirements
+We may disclose your information if required by law, court order, or government authority, or if necessary to protect our rights, property, or the safety of users.
+
+4.3 Business Transfers
+In the event of a merger, acquisition, or sale of assets, your data may be transferred to the acquiring entity. We will notify you via email 30 days before any such transfer.
+
+4.4 We Do Not Sell Your Data
+We never sell, rent, or trade your personal information to third parties for marketing purposes.
+
+5. DATA RETENTION
+- Account data is retained while your account is active and for 2 years after closure
+- Support tickets and conversation logs are retained for 3 years
+- Payment records are retained for 7 years for tax and legal compliance
+- Usage/analytics data is anonymized after 12 months
+
+6. YOUR RIGHTS (GDPR / CCPA)
+Depending on your location, you may have the following rights:
+- Right to Access: Request a copy of all personal data we hold about you
+- Right to Rectification: Correct inaccurate or incomplete data
+- Right to Erasure: Request deletion of your personal data ("right to be forgotten")
+- Right to Portability: Receive your data in a machine-readable format
+- Right to Object: Opt out of certain processing activities
+- Right to Restrict Processing: Limit how we use your data
+
+To exercise any of these rights, email privacy@novasupport.com. We will respond within 30 days.
+
+7. DATA SECURITY
+We implement industry-standard security measures:
+- AES-256 encryption for data at rest
+- TLS 1.3 for data in transit
+- Multi-factor authentication options
+- Regular third-party security audits and penetration testing
+- SOC 2 Type II certified infrastructure
+- Role-based access controls for all staff
+
+8. CHILDREN'S PRIVACY
+Our services are not directed to children under 16. We do not knowingly collect personal information from minors. If we become aware that a child has provided us data, we will delete it immediately.
+
+9. INTERNATIONAL DATA TRANSFERS
+We primarily store data in the United States. If you are located in the EU or UK, your data may be transferred internationally under Standard Contractual Clauses (SCCs) approved by the European Commission.
+
+10. CONTACT US
+Privacy Officer: privacy@novasupport.com
+NovaSupportInc., 123 Tech Boulevard, Suite 400, San Francisco, CA 94105
